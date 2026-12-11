@@ -67,17 +67,17 @@ export class Chat implements OnDestroy {
   readonly topics = [
     {
       number: '01',
-      title: 'The things I make',
+      title: 'What has Subhadra worked on?',
       question: 'What has Subhadra worked on professionally?',
     },
     {
       number: '02',
-      title: 'The things I love',
+      title: 'What are her interests?',
       question: "What are Subhadra's personal interests and hobbies?",
     },
     {
       number: '03',
-      title: 'What inspires me',
+      title: 'What inspires her?',
       question: 'What does Subhadra enjoy reading and watching?',
     },
   ];

@@ -10,7 +10,7 @@
                                           "what does Subhadra do",
                                           "tell me about yourself"
                                       ],
-                          "answer":  "Subhadra Srivatsan is a Boston-based Product Owner with a background spanning enterprise SaaS, business analytics, AI-assisted search, product discovery, and technical delivery. She is strongest at turning customer needs and complex workflows into clear requirements, measurable product decisions, and practical releases. Her experience combines product judgment, analytics, cross-functional collaboration, and enough technical depth to work effectively with engineering teams. She may be a useful candidate for teams seeking a thoughtful product professional who can connect customer value, data, and delivery, and she would welcome the opportunity to demonstrate that fit."
+                          "answer":  "Subhadra Srivatsan is a Boston-based Product Owner and Business Analyst with 4+ years of experience using customer insights, operational data, and revenue priorities to improve enterprise SaaS products. Her work spans Salesforce scheduling, AI-assisted knowledge search, product discovery, analytics, and cross-functional delivery. She has contributed to protecting $750K+ in at-risk ARR and improving on-time SLA resolution from 68% to 73%."
                       },
                       {
                           "question":  "What is Subhadra\u0027s current role?",
@@ -20,17 +20,18 @@
                                           "what is she doing now",
                                           "where does Subhadra work"
                                       ],
-                          "answer":  "Subhadra is a Product Owner at Engageware, working on Scheduler for Salesforce, an enterprise SaaS product. Her work includes product discovery, PRDs, epics, user stories, roadmap prioritization, release planning, workflow validation, accessibility testing, and collaboration with Engineering, UX, Support, and Solution Architects."
+                          "answer":  "Subhadra has been a Product Owner at Engageware in Burlington, Massachusetts since August 2025, working on Scheduler for Salesforce. She owns discovery through PRDs, epics, and user stories; prioritizes requests using impact, ARR, confidence, and roadmap criteria; and collaborates with Engineering, UX, and Support. She prioritized 22 feature requests around ideal customer profiles and Tier 1 customer needs, with a focus on simplifying Salesforce admin setup. Her work includes release planning for financial services and healthcare customers, Salesforce workflow validation, WCAG 2.2 accessibility reporting through usability, keyboard, voice, and screen-reader testing, and an AI-powered Salesforce workflow using Agentforce prompts configured for enterprise data governance requirements."
                       },
                       {
                           "question":  "What professional experience does Subhadra have?",
                           "aliases":  [
                                           "work history",
+                                          "What has Subhadra worked on professionally?",
                                           "career history",
                                           "previous roles",
                                           "experience"
                                       ],
-                          "answer":  "Subhadra\u0027s experience includes Product Owner and Technical Business Analyst roles at Engageware, a Marketing Analyst role at the University of Massachusetts Boston, and a Quality Services Associate and Tester role at Amazon. Her work has covered enterprise SaaS, Salesforce scheduling, knowledge management for financial institutions, GenAI search, analytics, product operations, marketing analytics, and software quality."
+                          "answer":  "Subhadra started working at 19 as an international exams invigilator at the British Council, before joining Amazon. She worked as a Quality Services Associate / Tester at Amazon in India from May 2019 to September 2021, a Marketing Analyst at UMass Boston from September 2021 to May 2023, and a Tech Business Analyst at Engageware from July 2023 to August 2025. She has been a Product Owner at Engageware since August 2025. Her experience spans software quality, marketing analytics, enterprise knowledge management for financial institutions, AI search, and Salesforce scheduling."
                       },
                       {
                           "question":  "What are Subhadra\u0027s product management skills?",
@@ -49,7 +50,7 @@
                                           "tools",
                                           "technology experience"
                                       ],
-                          "answer":  "Subhadra works with product and AI adoption metrics, KPI reporting, SQL, Power BI, Tableau, Snowflake, Python, Advanced Excel, REST APIs, Swagger documentation, React, Vite, TypeScript, GitHub, Vercel, Salesforce Lightning Flows, reports, formula fields, and custom objects."
+                          "answer":  "Subhadra works with product metrics, AI adoption planning, KPI reporting, SQL, Power BI, Tableau, Snowflake, Python, and Advanced Excel. Her tools include REST APIs, Swagger API documentation, React, Vite, TypeScript, shadcn components, Vercel, GitHub, VS Code, Apex, Salesforce Lightning Flows, reports, formula fields, merge fields, and custom objects. Her UX skills include Figma, Framer, workflow mapping, wireframing, usability testing, WCAG 2.2 accessibility testing, and customer journey mapping."
                       },
                       {
                           "question":  "What AI and search experience does Subhadra have?",
@@ -70,7 +71,7 @@
                                           "results",
                                           "accomplishments"
                                       ],
-                          "answer":  "Her resume reports contributions to protecting more than $500K in at-risk ARR, supporting 100% renewals and zero churn for a Scheduler customer base, helping land early adopters through three-year contracts worth up to $50K in expansion revenue per account, improving on-time SLA resolution from 68% to 73%, increasing campaign participation by 25%, and helping reduce post-release bugs by 40%."
+                          "answer":  "Her r\u00e9sum\u00e9 reports contributions to protecting $750K+ in at-risk ARR overall. This includes delivery of a requested Scheduler for Salesforce capability that helped protect more than $500K in at-risk ARR. She contributed to 100% customer renewals and zero churn across the Scheduler customer base through roadmap and release planning, and supported early-adopter three-year contracts with up to $50K in expansion revenue per account. She also helped improve on-time SLA resolution from 68% to 73%, increased campaign participation by 25% at UMass Boston, and helped reduce post-release bugs by 40% at Amazon."
                       },
                       {
                           "question":  "What is Subhadra\u0027s education?",
@@ -118,7 +119,8 @@
                                           "what is Subhadra like personally",
                                           "tell me something personal about Subhadra",
                                           "Subhadra outside work",
-                                          "personality and interests"
+                                          "personality and interests",
+                                          "What are Subhadra\u0027s personal interests and hobbies?"
                                       ],
                           "answer":  "Outside work, Subhadra enjoys knitting, embroidery, fiction, anime, wide-ranging music, sitcoms, and collecting visual inspiration with strong Pinterest mood-board energy. She prefers spending less time on Instagram so she can dream, create, explore interests, and enjoy life more directly. She describes herself as mostly millennial with perhaps five percent Gen Z energy, and she is working on being more consistent at the gym despite feeling unexpectedly shy there."
                       },
@@ -154,6 +156,10 @@
                                           "interesting vocabulary"
                                       ],
                           "answer":  "Subhadra knows that obsequious describes someone who is excessively eager to please or obey. Example: The obsequious aide agreed with every proposal before the quarterly risk review had even begun."
-                      }
+                      },
+                      {"question": "What is a fun fact about Subhadra?", "aliases": ["fun fact", "first job", "British Council", "international exams invigilator", "when did Subhadra start working", "started working at 19"], "answer": "Subhadra started working at 19 as an international exams invigilator at the British Council. She moved on to Amazon and has been building her career ever since."},
+                      {"question": "What did Subhadra do as a Tech Business Analyst at Engageware?", "aliases": ["business analyst at Engageware", "knowledge management work", "discovery sessions", "SLA improvement", "previous Engageware role"], "answer": "From July 2023 to August 2025, Subhadra supported enterprise knowledge management platforms for financial institutions at Engageware. She led 50+ discovery sessions and translated customer feedback and technical workflows into prioritized Jira stories, dashboards, documentation, prototypes, and enablement materials. She analyzed AI search quality, user feedback, token cost and usage, and adoption barriers; translated OpenAI API, LangChain, prompt caching, and small-model routing concepts into requirements; and monitored AI failures, data freshness, and search performance with DataDog and triage insights. She built Power BI dashboards for velocity, churn, revenue, MRR, interviews, and operational KPIs, and used triage-log queries to redesign routing workflows, improving on-time SLA resolution from 68% to 73%."},
+                      {"question": "What did Subhadra do at Amazon?", "aliases": ["Amazon experience", "quality assurance", "testing experience", "automated test cases"], "answer": "Subhadra was a Quality Services Associate / Tester at Amazon in India from May 2019 to September 2021. She managed execution and tracking of 12,000+ automated test cases across deployment cycles, identified failure patterns, and escalated root causes, helping reduce post-release bugs by 40%. She used Excel pivot tables and macros to summarize defect trends for global QA leads and created documentation that improved first-pass test success across regions."},
+                      {"question": "What did Subhadra do as a Marketing Analyst?", "aliases": ["UMass marketing", "marketing experience", "campaign participation"], "answer": "Subhadra worked as a Marketing Analyst at the University of Massachusetts Boston from September 2021 to May 2023. She increased campaign participation by 25% through data-led targeting and community performance tracking, built Power BI dashboards for campaign KPIs and leadership decisions, and created brand-aligned nonprofit event marketing assets using Canva and Adobe."}
                   ]
 }
