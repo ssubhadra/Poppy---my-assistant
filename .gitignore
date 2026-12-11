@@ -51,3 +51,7 @@ __screenshots__/
 # System files
 .DS_Store
 Thumbs.db
+
+# Local private profile sources (exclude from deployment separately)
+/.private/
+**/private-memory.md
