@@ -97,3 +97,6 @@ The reported $500K+ protected annual recurring revenue is included in the $750K+
 ## What music, books, and shows does Subhadra enjoy?
 
 Her recorded reading includes Player Piano and Dungeon Crawler Carl. Shows and films she enjoys include The Mentalist and Jumanji, alongside anime and sitcoms in her profile. Her music spans melodic music, darkwave, synthwave, EDM, indie pop, country, and rock. She listens to Evanescence, Steve Jablonsky, Hans Zimmer, Gibran Alcocer, and Joel Sunny. These are recorded interests, not a guarantee of what she is currently reading or watching.
+## Why this logo? What does the psi symbol mean in the portfolio branding?
+
+The logo uses the Greek letter psi (the symbol beside Poppy's name), which represents the wave function in quantum mechanics. Subhadra chose it because of her personal interest in quantum ideas, possible realities, and alternate timelines. It connects the portfolio's visual identity to something she enjoys thinking about beyond work. This is personal and creative inspiration, not a scientific claim that alternate versions of her have been proven to exist. Questions about the logo, psi, the symbol, its meaning, why she chose it, or the portfolio brand refer to this explanation.

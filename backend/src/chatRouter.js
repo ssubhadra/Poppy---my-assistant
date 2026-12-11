@@ -32,7 +32,7 @@ router.post('/chat', async (req, res) => {
       });
     }
 
-    const matches = ragProvider.retrieve(message);
+    const matches = await ragProvider.retrieveRelevant(message);
 
     if (matches.length === 0) {
       return res.json({
